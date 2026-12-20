@@ -107,7 +107,7 @@ html,body {position:fixed;inset:0;overflow:hidden;background:#074955;overscroll-
 #status-progress{accent-color:#ffc461;width:min(45vw,340px);bottom:14%}
 #rotate{display:none;position:fixed;inset:0;z-index:100;background:radial-gradient(circle,#10727d,#073849);align-items:center;justify-content:center;flex-direction:column;font:600 20px system-ui;color:#fff4d7;text-align:center}
 #rotate img{width:80%;margin-bottom:32px}
-@media (orientation:portrait){#rotate{display:flex}}
+@media (orientation:portrait) and (pointer:coarse) and (hover:none){#rotate{display:flex}}
 </style></head>
 	<body><div id="rotate"><img src="logo.png" alt="Uncharted Waters">Turn your phone sideways to play</div>
 <script>
@@ -167,11 +167,11 @@ document.addEventListener("pointerup",function enter(e){
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":80163556,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":80515292,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 const loadGameFile = engine.preloadFile.bind(engine);
-const packURL = "index.pck?v=ad55d870fc2f53e0";
+const packURL = "index.pck?v=9c181b709aa0048c";
 GODOT_CONFIG.fileSizes[packURL] = GODOT_CONFIG.fileSizes["index.pck"];
 engine.preloadFile = (url,path) => loadGameFile(url === "index.pck" ? packURL : url,path);
 
