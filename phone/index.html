@@ -167,11 +167,11 @@ document.addEventListener("pointerup",function enter(e){
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":79700332,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":80120580,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 const loadGameFile = engine.preloadFile.bind(engine);
-const packURL = "index.pck?v=d849b70fd00ebe7d";
+const packURL = "index.pck?v=2c10deeb2e7e0b08";
 GODOT_CONFIG.fileSizes[packURL] = GODOT_CONFIG.fileSizes["index.pck"];
 engine.preloadFile = (url,path) => loadGameFile(url === "index.pck" ? packURL : url,path);
 
